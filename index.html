@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0c7c86" />
+    <meta name="description" content="أدواتك — أدوات رقمية عربية مجانية تعمل مباشرة من المتصفح." />
+    <title>أدواتك | أدوات رقمية مجانية</title>
+    <link rel="icon" type="image/svg+xml" href="logo.svg" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="announcement">
+      <div class="container announcement-inner">
+        <span class="announcement-dot"></span>
+        <span>أدواتك مجانية، سريعة، وملفاتك تبقى على جهازك</span>
+        <button class="announcement-close" id="announcement-close" aria-label="إغلاق التنبيه">×</button>
+      </div>
+    </div>
+
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a class="brand" href="#top" aria-label="أدواتك - الصفحة الرئيسية">
+          <span class="brand-mark"><span></span><span></span><span></span></span>
+          <span class="brand-copy"><strong>أدواتك</strong><small>ADWATK</small></span>
+        </a>
+        <nav class="main-nav" aria-label="التنقل الرئيسي">
+          <a href="#tools">الأدوات</a>
+          <a href="#how-it-works">كيف تعمل؟</a>
+          <a href="#privacy">الخصوصية</a>
+        </nav>
+        <div class="header-actions">
+          <button class="icon-button" id="theme-toggle" aria-label="تبديل الوضع الليلي" title="تبديل الوضع الليلي">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.6 15.8A8.5 8.5 0 0 1 8.2 3.4 8.5 8.5 0 1 0 20.6 15.8Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </button>
+          <a class="button button-small button-ghost" href="#favorites"><span id="favorite-count">0</span> مفضلة</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-glow hero-glow-one"></div>
+        <div class="hero-glow hero-glow-two"></div>
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <div class="eyebrow"><span class="eyebrow-line"></span> مساحة واحدة لإنجاز أكثر</div>
+            <h1>كل الأدوات التي تحتاجها.<br /><em>ببساطة.</em></h1>
+            <p class="hero-lead">أدوات رقمية عربية مجانية تساعدك على إنجاز مهامك اليومية من الهاتف أو الكمبيوتر، بلا تسجيل وبلا تعقيد.</p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#tools">اكتشف الأدوات <span>←</span></a>
+              <a class="text-link" href="#how-it-works">تعرف على الفكرة <span>↗</span></a>
+            </div>
+            <div class="hero-trust">
+              <div class="avatar-stack" aria-hidden="true"><span>ط</span><span>م</span><span>ص</span><span>ع</span></div>
+              <span>مفيد للطلاب، الموظفين، وصنّاع المحتوى</span>
+            </div>
+          </div>
+          <div class="hero-orbit" aria-label="تصنيف الأدوات">
+            <div class="orbit-ring orbit-ring-outer"></div>
+            <div class="orbit-ring orbit-ring-inner"></div>
+            <div class="orbit-center"><span class="center-spark">✦</span><strong>أدواتك</strong><small>أنجزها الآن</small></div>
+            <div class="orbit-card orbit-card-top"><span class="mini-icon icon-mint">Aa</span><span>نصوص</span></div>
+            <div class="orbit-card orbit-card-right"><span class="mini-icon icon-yellow">%</span><span>حسابات</span></div>
+            <div class="orbit-card orbit-card-bottom"><span class="mini-icon icon-blue">▧</span><span>صور</span></div>
+            <div class="orbit-card orbit-card-left"><span class="mini-icon icon-coral">⌘</span><span>طلاب</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="tools-section" id="tools">
+        <div class="container">
+          <div class="section-heading">
+            <div><div class="eyebrow"><span class="eyebrow-line"></span> اختر ما يناسبك</div><h2>أدوات مصممة <em>ليومك.</em></h2></div>
+            <p>حلول صغيرة لمهام كبيرة، تعمل مباشرة من متصفحك وتحترم وقتك وخصوصيتك.</p>
+          </div>
+
+          <div class="tool-discovery">
+            <label class="search-box" for="tool-search">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.8" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m16.2 16.2 4.2 4.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              <input id="tool-search" type="search" placeholder="ابحث عن أداة..." autocomplete="off" />
+              <kbd>/</kbd>
+            </label>
+            <div class="category-pills" id="category-pills" aria-label="تصنيفات الأدوات"></div>
+          </div>
+
+          <div class="tools-layout">
+            <div class="tools-main">
+              <div class="results-meta"><span id="results-count">0 أداة</span><button class="clear-search" id="clear-search">مسح البحث</button></div>
+              <div class="tools-grid" id="tools-grid"></div>
+              <div class="empty-state" id="empty-state" hidden><div class="empty-icon">⌕</div><h3>لم نجد ما تبحث عنه</h3><p>جرّب كلمة أخرى أو تصفح أحد التصنيفات.</p></div>
+            </div>
+            <aside class="favorites-panel" id="favorites">
+              <div class="favorites-heading"><div><span class="section-kicker">مساحتك</span><h3>المفضلة</h3></div><span class="heart-outline">♡</span></div>
+              <p class="favorites-empty" id="favorites-empty">احفظ الأدوات التي تستخدمها كثيرًا لتصل إليها أسرع.</p>
+              <div class="favorite-list" id="favorite-list"></div>
+              <div class="favorites-tip"><span>✦</span> تُحفظ على جهازك فقط، دون تسجيل.</div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="workspace-section" id="workspace" aria-live="polite">
+        <div class="container">
+          <div class="workspace-empty" id="workspace-empty"><span class="workspace-spark">✦</span><h2>اختر أداة وابدأ</h2><p>ستظهر مساحة العمل هنا — بدون نوافذ مزعجة أو خطوات طويلة.</p></div>
+          <div class="workspace-card" id="workspace-card" hidden></div>
+        </div>
+      </section>
+
+      <section class="how-section" id="how-it-works">
+        <div class="container">
+          <div class="section-heading compact"><div><div class="eyebrow"><span class="eyebrow-line"></span> بهذه السهولة</div><h2>أنجزها في <em>ثلاث خطوات.</em></h2></div></div>
+          <div class="steps-grid">
+            <article class="step-card"><span class="step-number">01</span><div class="step-icon">⌕</div><h3>اختر الأداة</h3><p>ابحث عن الأداة التي تحتاجها أو تصفح الأقسام المختلفة.</p></article>
+            <article class="step-card step-card-featured"><span class="step-number">02</span><div class="step-icon">✦</div><h3>أنجز مهمتك</h3><p>أدخل بياناتك وشاهد النتيجة فورًا، بكل وضوح وبدون تسجيل.</p></article>
+            <article class="step-card"><span class="step-number">03</span><div class="step-icon">↓</div><h3>انسخ أو نزّل</h3><p>احتفظ بالنتيجة أو شارك الأداة مع من يحتاجها.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="privacy-section" id="privacy">
+        <div class="container privacy-box">
+          <div class="privacy-symbol"><span></span><span></span><span></span></div>
+          <div><span class="section-kicker">خصوصيتك أولاً</span><h2>ملفاتك تبقى <em>لك.</em></h2><p>أدوات الصور تعمل داخل متصفحك مباشرة. لا نرفع ملفاتك إلى خادم ولا نحتفظ بها. الأدوات المجانية لا تحتاج إلى حساب.</p></div>
+          <div class="privacy-checks"><span>✓ بدون تسجيل</span><span>✓ معالجة محلية</span><span>✓ مجانية دائمًا</span></div>
+        </div>
+      </section>
+
+      <section class="cta-section"><div class="container cta-inner"><div><span class="section-kicker">الأداة التالية بانتظارك</span><h2>فكرة بسيطة.<br /><em>فرق كبير.</em></h2></div><a class="button button-light" href="#tools">استكشف كل الأدوات <span>←</span></a></div></section>
+    </main>
+
+    <footer class="site-footer"><div class="container footer-inner"><a class="brand" href="#top"><span class="brand-mark"><span></span><span></span><span></span></span><span class="brand-copy"><strong>أدواتك</strong><small>ADWATK</small></span></a><p>أدوات عربية تساعدك تنجز أكثر.</p><div class="footer-meta"><span>© 2026 أدواتك</span><a href="#privacy">الخصوصية</a></div></div></footer>
+
+    <div class="toast" id="toast" role="status"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
